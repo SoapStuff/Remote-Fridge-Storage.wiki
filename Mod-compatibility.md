@@ -11,5 +11,16 @@ public interface IRemoteFridgeApi
         void UseCustomCraftingMenu(bool enabled);
     }
 ```
-And in the places where you query the items from the fridge replace it with the `cs IRemoteFridge.Fridge()` function.
-To disable the custom menu from Remote Fridge Storage you can call `cs IRemoteFridge.UseCustomCraftingMenu(false)`
+You can then receive an instance of the api with:
+```cs
+IRemoteFridgeApi = helper.ModRegistry.GetApi<IRemoteFridgeApi>("EternalSoap.RemoteFridgeStorage");
+```
+
+And in the places where you query the items from the fridge replace it with:
+```cs 
+remoteFridgeApi.Fridge()
+```
+To disable the custom menu from Remote Fridge Storage you can use:
+```cs 
+remoteFridgeApi.UseCustomCraftingMenu(false)
+```
