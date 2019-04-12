@@ -1,3 +1,5 @@
+THIS API IS CURRENTLY UNDER CONSTRUCTIOn
+
 Remote fridge storages makes the following changes:
 * Game1.activeClickableMenu is replaced with RemoteFridgeCraftingPage when the cooking menu is opened
 * CraftingRecipe.consumeIngredients is replaced with a modified patched version
