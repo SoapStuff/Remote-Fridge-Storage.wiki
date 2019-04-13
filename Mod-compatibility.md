@@ -15,7 +15,7 @@ public interface IRemoteFridgeApi
 ```
 You can then receive an instance of the api with:
 ```cs
-IRemoteFridgeApi = helper.ModRegistry.GetApi<IRemoteFridgeApi>("EternalSoap.RemoteFridgeStorage");
+IRemoteFridgeApi api = helper.ModRegistry.GetApi<IRemoteFridgeApi>("EternalSoap.RemoteFridgeStorage");
 ```
 
 And in the places where you query the items from the fridge replace it with:
