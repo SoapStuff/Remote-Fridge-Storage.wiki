@@ -8,7 +8,16 @@ To make your mod compatible you need to to create the following interface:
 public interface IRemoteFridgeApi
     {
         IList<Item> Fridge();
-        void UseCustomCraftingMenu(bool enabled);
+        
+        void UseCustomCraftingMenu(bool enabled = false);
+
+        void UpdateFridgeContents();
+
+        bool IsFridgeChest(Chest chest);
+
+        bool AddFridgeChest(Chest chest);
+
+        bool RemoveFridgeChest(Chest chest);
     }
 ```
 You can then receive an instance of the api with:
